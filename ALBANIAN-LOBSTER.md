@@ -1,5 +1,3 @@
-Welcome to the albanian-lobster wiki!
-
 We plan on having many steps of development with our Albanian Lobster, including but not limited to:
 
 1. Android client (web view/web design layout)
